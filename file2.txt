@@ -1,1 +1,2 @@
 second sample git file
+added some info
